@@ -50,12 +50,18 @@ ul, ol {
 .site-header {
   position: fixed;
   top: 20px;
-  left: 30px;
+  left: 32px;
   z-index: 100;
 }
 
 .site-header a {
-  display: inline-block;
+  display: block;
+}
+
+@media (max-width: 700px) {
+  .site-header {
+    left: 16px;
+  }
 }
 
 #logo {
@@ -101,14 +107,6 @@ body {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-}
-
-.col-nav-email {
-  font-size: 13px;
-  font-style: italic;
-  letter-spacing: -0.01em;
-  color: var(--black);
-  padding-bottom: 20px;
 }
 
 .col-nav nav {
@@ -573,10 +571,14 @@ body {
     display: block;
   }
 
+  .site-header {
+    position: absolute;
+  }
+
   .site-content {
     flex-direction: column;
     gap: 0;
-    padding: 0 20px 60px;
+    padding: 80px 20px 60px;
     height: auto;
   }
 
@@ -603,6 +605,10 @@ body {
     padding-top: 20px;
   }
 
+  .col-mid:empty {
+    display: none;
+  }
+
   .col-main {
     height: auto;
     overflow-y: visible;
@@ -614,12 +620,8 @@ body {
 }
 
 @media (max-width: 480px) {
-  .site-header {
-    padding: 16px 16px 0;
-  }
-
   .site-content {
-    padding: 0 16px 60px;
+    padding: 80px 16px 60px;
   }
 
   #logo {
