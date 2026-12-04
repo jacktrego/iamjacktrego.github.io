@@ -10,6 +10,7 @@
 
 const READING = [
   { year: 2026, books: [
+    "Crónica de una muerte anunciada by Gabriel García Márquez",
     "Dooneen by Keith Ridgway",
     "Transcription by Ben Lerner",
     "Riverwork by Lisa Robertson",
