@@ -29,13 +29,13 @@
     <div class="col-mid">
       <ul id="writing-nav">
         <li><a href="#" class="writing-link" data-section="poems">Poems</a></li>
-        <li><a href="#" class="writing-link" data-section="essays">Essays</a></li>
+        <li><a href="#" class="writing-link" data-section="prose">Prose</a></li>
         <li><a href="#" class="writing-link" data-section="research">Research</a></li>
       </ul>
     </div>
 
     <!-- Right: writing content, empty until clicked -->
-    <div class="col-main">
+    <div class="col-main is-empty">
 
       <div class="writing-panel" id="writing-poems" style="display:none">
         <div class="writing-section">
@@ -52,7 +52,7 @@
         </div>
       </div>
 
-      <div class="writing-panel" id="writing-essays" style="display:none">
+      <div class="writing-panel" id="writing-prose" style="display:none">
         <div class="writing-section">
           <ul>
             <li><a href="https://jacktrego.substack.com/" target="_blank">jacktrego.substack.com</a></li>
@@ -91,6 +91,7 @@
         writingPanels.forEach(p => p.style.display = 'none');
         const panel = document.getElementById('writing-' + target);
         if (panel) panel.style.display = 'block';
+        document.querySelector('.col-main').classList.remove('is-empty');
       });
     });
   </script>

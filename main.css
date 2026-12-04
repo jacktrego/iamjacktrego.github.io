@@ -617,6 +617,11 @@ body {
     padding-top: 20px;
     padding-bottom: 60px;
   }
+
+  /* Writer page before a section is picked: no divider over an empty column */
+  .col-main.is-empty {
+    display: none;
+  }
 }
 
 @media (max-width: 480px) {
